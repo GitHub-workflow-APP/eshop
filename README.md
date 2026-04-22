@@ -1,6 +1,6 @@
 # eShop Reference Application - "Northern Mountains"
 
-A reference .NET application implementing an eCommerce web site using a services-based architecture.
+A reference .NET application implementing an eCommerce web site using a services-based architecture.h
 
 ![eShop Reference Application architecture diagram](img/eshop_architecture.png)
 
